@@ -1,3 +1,4 @@
+
 package Stack;
 
 import SinglyLinkedList.SinglyLinkedList;
@@ -31,6 +32,6 @@ public class SLinkedStack<E> implements Stack<E> {
     }
 
     public void display(){
-        slist.display2();
+
     }
 }

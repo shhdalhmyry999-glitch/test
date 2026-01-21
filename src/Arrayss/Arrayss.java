@@ -2,7 +2,7 @@ package Arrayss;
 
 import java.util.Scanner;
 
-public class Arrays {
+public class Arrayss {
     Scanner scanner =new Scanner(System.in);
 
     public void Traversal(int []a){

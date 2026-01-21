@@ -31,6 +31,6 @@ public class DLinkedQueque<E> implements Queue<E> {
     }
 
     public void display(){
-        dlist.display2();
+        dlist.display();
     }
 }

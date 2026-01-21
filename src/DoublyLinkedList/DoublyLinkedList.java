@@ -64,14 +64,6 @@ public class DoublyLinkedList<E> {
 
 
     }
-
-
-
-
-
-
-
-
     class Node<E>{
         private Node<E> prev;
         private E data;
